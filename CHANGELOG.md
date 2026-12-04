@@ -7,6 +7,22 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-04
+
+### Added
+- Aggiunta riga `apache/airflow` nella tabella Open Source e trafiletto dedicato per la PR `#77633` (gestione errori `ValueError` su `set_xcom` conforme a RFC 9457).
+- Aggiunti i progetti pubblici `tennis-network-analysis` (`Python, NetworkX, LaTeX`) e `room-sweep-sentinel` (`Flutter, Dart, FastAPI`) nella sezione Selected Work, riordinata dal repository piu recente.
+- Aggiornata la suite Stratum in Specialized Tooling con tutti e 7 i repository pubblici per Apache Superset 6.1.0 (`stratum-bar`, `stratum-hierarchical-table`, `stratum-calendar-filter`, `stratum-heatmap`, `stratum-kpi`, `stratum-donut`, `navigation-hub`) e aggiunti `Dart`, `Apache Airflow`, `Flutter`, `Jetpack Compose`, `NetworkX` e `FastAPI` nel Toolkit.
+
+### Changed
+- Sincronizzato lo stato live delle Pull Request Open Source al 4 Dicembre 2026:
+  - `apache/superset`: `24 merged · 2 in review` dopo i merge di `#45931`, `#46080`, `#43695`, `#46692`, `#45186` e `#45205`, la chiusura di `#45822` e i nuovi focus aperti `#46083` e `#45895` (con riferimento alle precedenti PR i18n `#38948` e `#38821`).
+  - `trinodb/trino`: `2 merged` dopo il merge della PR `#31546` (conservazione statistiche NDV Iceberg).
+  - `iausathub/satchecker`: `1 merged · 4 in review` dopo il merge della PR `#268` (metriche FOV).
+  - `PostHog/posthog.com`: aggiornato il focus `1 in review` dalla chiusa `#21289` alla nuova PR `#22967` (resilienza auth Strapi su `/connect/posthog/redirect`).
+  - `walkersutton/Cyclemetry`: completato il trafiletto con il riferimento alla quinta PR mergiata (`#57`).
+  - Aggiornata la descrizione di `fuel-ledger-android` con predizione autonomia, cicli stipendio e supporto Android Auto (v0.14.0).
+
 ## [1.0.3] - 2026-10-20
 
 ### Added
