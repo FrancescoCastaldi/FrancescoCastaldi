@@ -34,13 +34,13 @@
 
 ### I &mdash; Open Source
 
-<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 4 December 2026.</sub>
+<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 7 December 2026.</sub>
 
 <br>
 
 | Project | Domain | My pull requests |
 | :--- | :--- | :--- |
-| **[apache / superset](https://github.com/apache/superset)** | Enterprise data exploration & visualization | [24 merged &middot; 2 in review](https://github.com/apache/superset/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
+| **[apache / superset](https://github.com/apache/superset)** | Enterprise data exploration & visualization | [25 merged &middot; 1 in review](https://github.com/apache/superset/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[nodejs / node](https://github.com/nodejs/node)** | JavaScript runtime built on Chrome's V8 engine | [1 in review](https://github.com/nodejs/node/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[mattermost / mattermost-plugin-mscalendar](https://github.com/mattermost/mattermost-plugin-mscalendar)** | Microsoft 365 calendar integration | [4 merged](https://github.com/mattermost/mattermost-plugin-mscalendar/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[Canner / WrenAI](https://github.com/Canner/WrenAI)** | Conversational GenAI agent for Text-to-SQL | [2 merged](https://github.com/Canner/WrenAI/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
@@ -64,11 +64,11 @@
 
 Open right now:
 
-- [#46083](https://github.com/apache/superset/pull/46083) &nbsp;&middot;&nbsp; replaced `dom-to-pdf` with `dom-to-image-more` and `jspdf` for dashboard PDF export (#45885)
 - [#45895](https://github.com/apache/superset/pull/45895) &nbsp;&middot;&nbsp; partitioned semantic layer cache keys by user when `CACHE_QUERY_BY_USER` is enabled (#45877)
 
 Merged since late August (plus [#38948](https://github.com/apache/superset/pull/38948) and [#38821](https://github.com/apache/superset/pull/38821) earlier in 2026):
 
+- [#46083](https://github.com/apache/superset/pull/46083) &nbsp;&middot;&nbsp; replaced `dom-to-pdf` with `dom-to-image-more` and `jspdf` for dashboard PDF export (#45885)
 - [#45205](https://github.com/apache/superset/pull/45205) &nbsp;&middot;&nbsp; added unit test coverage for CockroachDB, MotherDuck, DynamoDB, Firebolt, Google Sheets, Synapse, and OceanBase engine specs
 - [#45186](https://github.com/apache/superset/pull/45186) &nbsp;&middot;&nbsp; added dependency vulnerability remediation guide, bounded msgpack, and bumped `superset-core` pyarrow floor (#45087)
 - [#46692](https://github.com/apache/superset/pull/46692) &nbsp;&middot;&nbsp; prevented Select from firing `onChange` on unmatched paste and guarded `DatabaseSelector` (#46691)
