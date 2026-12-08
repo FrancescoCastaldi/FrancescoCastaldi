@@ -57,7 +57,6 @@
 | **[iausathub / satchecker](https://github.com/iausathub/satchecker)** | IAU CPS SatHub tool for satellite position prediction | [1 merged &middot; 4 in review](https://github.com/iausathub/satchecker/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[PostHog / posthog.com](https://github.com/PostHog/posthog.com)** | Official docs, website, and handbook for PostHog | [1 in review](https://github.com/PostHog/posthog.com/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[walkersutton / Cyclemetry](https://github.com/walkersutton/Cyclemetry)** | Telemetry video overlays from GPS data | [5 merged](https://github.com/walkersutton/Cyclemetry/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
-| **[bersipy / Java_2D_engine_prototype](https://github.com/bersipy/Java_2D_engine_prototype)** | Java 2D game engine prototype | [1 merged](https://github.com/bersipy/Java_2D_engine_prototype/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 
 <br>
 

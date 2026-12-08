@@ -7,11 +7,6 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
-## [1.1.2] - 2026-12-08
-
-### Added
-- Aggiunta la riga `bersipy/Java_2D_engine_prototype` (`1 merged`, PR `#1`) nella tabella Open Source, emersa dopo l'innalzamento a 1000 del limite di ricerca in `sync_prs.py`.
-
 ## [1.1.1] - 2026-12-08
 
 ### Changed
