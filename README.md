@@ -17,11 +17,11 @@
 <div align="center">
   <p>
     Computer Science Engineer &middot; Business Consultant at <b>Maps Healthcare S.p.A.</b><br>
-    MSc Informatics for Management &mdash; University of Bologna
+    MSc Informatics for Management, University of Bologna
   </p>
   <p>
-    <i>I build analytics platforms, measurement systems and engineering tooling &mdash;<br>
-    and contribute the same work upstream, where it is reviewed by people who know better.</i>
+    <i>I build analytics platforms, measurement systems and engineering tooling,<br>
+    and I contribute the same work upstream, where it is reviewed by people who know better.</i>
   </p>
 </div>
 
@@ -34,7 +34,7 @@
 
 ### I &mdash; Open Source
 
-<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 7 December 2026.</sub>
+<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 8 December 2026.</sub>
 
 <br>
 
@@ -43,7 +43,7 @@
 | **[apache / superset](https://github.com/apache/superset)** | Enterprise data exploration & visualization | [25 merged &middot; 1 in review](https://github.com/apache/superset/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[nodejs / node](https://github.com/nodejs/node)** | JavaScript runtime built on Chrome's V8 engine | [1 in review](https://github.com/nodejs/node/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[mattermost / mattermost-plugin-mscalendar](https://github.com/mattermost/mattermost-plugin-mscalendar)** | Microsoft 365 calendar integration | [4 merged](https://github.com/mattermost/mattermost-plugin-mscalendar/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
-| **[Canner / WrenAI](https://github.com/Canner/WrenAI)** | Conversational GenAI agent for Text-to-SQL | [2 merged](https://github.com/Canner/WrenAI/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
+| **[Canner / WrenAI](https://github.com/Canner/WrenAI)** | Conversational GenAI agent for Text-to-SQL | [2 merged &middot; 3 in review](https://github.com/Canner/WrenAI/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[evidence-dev / evidence](https://github.com/evidence-dev/evidence)** | Business intelligence as code | [3 in review](https://github.com/evidence-dev/evidence/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[trinodb / trino](https://github.com/trinodb/trino)** | Distributed SQL query engine | [2 merged](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[apache / airflow](https://github.com/apache/airflow)** | Workflow orchestration & scheduling platform | [1 in review](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
@@ -60,7 +60,7 @@
 
 <br>
 
-**Apache Superset** is where most of that upstream work lives &mdash; query correctness, engine metadata, visual plugin sorting, and the Italian localization.
+**Apache Superset** is where most of that upstream work lives: query correctness, engine metadata, visual plugin sorting, and the Italian localization.
 
 Open right now:
 
@@ -96,11 +96,11 @@ Merged since late August (plus [#38948](https://github.com/apache/superset/pull/
 &middot; **Node.js** [#66478](https://github.com/nodejs/node/pull/66478) *(in review)*: introduced <code>unicodeLineSeparators</code> option to the core readline interface for Unicode-compliant newline delimiter processing.<br>
 &middot; **Airflow** [#77633](https://github.com/apache/airflow/pull/77633) *(in review)*: aligned Execution API <code>set_xcom</code> <code>ValueError</code> handling with RFC 9457 structured error responses.<br>
 &middot; **Mattermost** ([4 merged](https://github.com/mattermost/mattermost-plugin-mscalendar/pulls?q=is%3Apr+author%3AFrancescoCastaldi)): merged connect message button on POST (#552, Issue #316), event time AM/PM spacing (#550, Issue #318), user time format preferences in views and notifications (#553, Issue #358), and comprehensive unit tests for token refresh and store lifecycle (#554, Issue #423).<br>
-&middot; **WrenAI** [#2753](https://github.com/Canner/WrenAI/pull/2753) &amp; [#2754](https://github.com/Canner/WrenAI/pull/2754) *(both merged)*: exposed Cube <code>orderBy</code> in the WASM TypeScript SDK (Issue #2700) and safeguarded multiline subquery wrap against trailing comment swallowing in SQL dialect generation (Issue #2733).<br>
+&middot; **WrenAI** [#2753](https://github.com/Canner/WrenAI/pull/2753) &amp; [#2754](https://github.com/Canner/WrenAI/pull/2754) *(both merged)*: exposed Cube <code>orderBy</code> in the WASM TypeScript SDK (Issue #2700) and safeguarded multiline subquery wrap against trailing comment swallowing in SQL dialect generation (Issue #2733); in review: [#2918](https://github.com/Canner/WrenAI/pull/2918) skipped the Nullable wrapper for non-nullable types in ClickHouse <code>CAST(NULL AS T)</code>, [#2919](https://github.com/Canner/WrenAI/pull/2919) added HTTP byte-Range support and <code>--host</code> to <code>wren genbi open</code>, and [#2920](https://github.com/Canner/WrenAI/pull/2920) ran MDL analysis on cubes when views are absent.<br>
 &middot; **Evidence** ([3 in review](https://github.com/evidence-dev/evidence/pulls?q=is%3Apr+author%3AFrancescoCastaldi)): architected an i18n localization system with LanguageSelector, and built <code>&lt;MetricCard&gt;</code>, <code>&lt;FilterPresets&gt;</code>, and <code>downIsGood</code> metric configuration.<br>
 &middot; **QuestDB** [#7850](https://github.com/questdb/questdb/pull/7850) *(in review)*: guarded SQL integer type boundaries against out-of-range float and double casting; and [#7](https://github.com/questdb/mcp-server-questdb/pull/7) *(merged)*: documented Gemini CLI among the supported coding agents for the QuestDB MCP server.<br>
 &middot; **Trino** [#31130](https://github.com/trinodb/trino/pull/31130) &amp; [#31546](https://github.com/trinodb/trino/pull/31546) *(both merged)*: corrected terminology and documentation inconsistencies, and retained Iceberg NDV column statistics across snapshot expiration and row-level writes.<br>
-&middot; **Docker CLI** [#7250](https://github.com/docker/cli/pull/7250) *(merged)*: resolved Zsh completion arithmetic evaluation errors &mdash; two follow-up proposals on error hooks and service mount ordering were closed without merge.<br>
+&middot; **Docker CLI** [#7250](https://github.com/docker/cli/pull/7250) *(merged)*: resolved Zsh completion arithmetic evaluation errors. Two follow-up proposals on error hooks and service mount ordering were closed without merge.<br>
 &middot; **Netdata** [#24352](https://github.com/netdata/netdata/pull/24352) *(merged)*: skipped space charting for optical and read-only drives on Windows.<br>
 &middot; **Kanister** [#4192](https://github.com/kanisterio/kanister/pull/4192) *(in review, CI green)*: introduced <code>imagePullSecrets</code> support into the operator Helm chart.<br>
 &middot; **Claude Code** [#65344](https://github.com/anthropics/claude-code/pull/65344) *(in review)*: corrected a premature return and outer pagination cutoff in the stale-issue marking script, and added a <code>--debug</code> flag to duplicate auto-close tooling.<br>

@@ -7,6 +7,12 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-08
+
+### Changed
+- Sincronizzato lo stato live delle Pull Request Open Source all'8 Dicembre 2026: `apache/superset` passa a `25 merged · 1 in review` dopo il merge della PR `#46083`, e `Canner/WrenAI` a `2 merged · 3 in review` con le PR in review `#2918`, `#2919` e `#2920`.
+- Aggiornata la data di stato del README e sostituiti i trattini lunghi usati come separatori di frase con punteggiatura naturale.
+
 ## [1.1.0] - 2026-12-04
 
 ### Added
