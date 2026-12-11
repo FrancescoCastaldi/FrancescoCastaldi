@@ -34,7 +34,7 @@
 
 ### I &mdash; Open Source
 
-<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 8 December 2026.</sub>
+<sub>Where my work goes through public review. Counts link to the live pull request list for each project. Status as of 11 December 2026.</sub>
 
 <br>
 
@@ -46,7 +46,7 @@
 | **[Canner / WrenAI](https://github.com/Canner/WrenAI)** | Conversational GenAI agent for Text-to-SQL | [2 merged &middot; 3 in review](https://github.com/Canner/WrenAI/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[evidence-dev / evidence](https://github.com/evidence-dev/evidence)** | Business intelligence as code | [3 in review](https://github.com/evidence-dev/evidence/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[trinodb / trino](https://github.com/trinodb/trino)** | Distributed SQL query engine | [2 merged](https://github.com/trinodb/trino/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
-| **[apache / airflow](https://github.com/apache/airflow)** | Workflow orchestration & scheduling platform | [1 in review](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
+| **[apache / airflow](https://github.com/apache/airflow)** | Workflow orchestration & scheduling platform | [2 in review](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[slothflowlabs / duckle](https://github.com/slothflowlabs/duckle)** | Workspace orchestration & template engine | [2 merged](https://github.com/slothflowlabs/duckle/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[docker / cli](https://github.com/docker/cli)** | Docker command-line interface | [1 merged](https://github.com/docker/cli/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
 | **[netdata / netdata](https://github.com/netdata/netdata)** | Real-time infrastructure monitoring | [1 merged](https://github.com/netdata/netdata/pulls?q=is%3Apr+author%3AFrancescoCastaldi) |
@@ -94,7 +94,7 @@ Merged since late August (plus [#38948](https://github.com/apache/superset/pull/
 
 <sub>Alongside it:
 &middot; **Node.js** [#66478](https://github.com/nodejs/node/pull/66478) *(in review)*: introduced <code>unicodeLineSeparators</code> option to the core readline interface for Unicode-compliant newline delimiter processing.<br>
-&middot; **Airflow** [#77633](https://github.com/apache/airflow/pull/77633) *(in review)*: aligned Execution API <code>set_xcom</code> <code>ValueError</code> handling with RFC 9457 structured error responses.<br>
+&middot; **Airflow** ([2 in review](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3AFrancescoCastaldi)): aligned Execution API <code>set_xcom</code> <code>ValueError</code> handling with RFC 9457 structured error responses ([#77633](https://github.com/apache/airflow/pull/77633)), and aligned deferred sensor <code>soft_fail</code> handling in the Task SDK with <code>execute()</code> ([#78650](https://github.com/apache/airflow/pull/78650)).<br>
 &middot; **Mattermost** ([4 merged](https://github.com/mattermost/mattermost-plugin-mscalendar/pulls?q=is%3Apr+author%3AFrancescoCastaldi)): merged connect message button on POST (#552, Issue #316), event time AM/PM spacing (#550, Issue #318), user time format preferences in views and notifications (#553, Issue #358), and comprehensive unit tests for token refresh and store lifecycle (#554, Issue #423).<br>
 &middot; **WrenAI** [#2753](https://github.com/Canner/WrenAI/pull/2753) &amp; [#2754](https://github.com/Canner/WrenAI/pull/2754) *(both merged)*: exposed Cube <code>orderBy</code> in the WASM TypeScript SDK (Issue #2700) and safeguarded multiline subquery wrap against trailing comment swallowing in SQL dialect generation (Issue #2733); in review: [#2918](https://github.com/Canner/WrenAI/pull/2918) skipped the Nullable wrapper for non-nullable types in ClickHouse <code>CAST(NULL AS T)</code>, [#2919](https://github.com/Canner/WrenAI/pull/2919) added HTTP byte-Range support and <code>--host</code> to <code>wren genbi open</code>, and [#2920](https://github.com/Canner/WrenAI/pull/2920) ran MDL analysis on cubes when views are absent.<br>
 &middot; **Evidence** ([3 in review](https://github.com/evidence-dev/evidence/pulls?q=is%3Apr+author%3AFrancescoCastaldi)): architected an i18n localization system with LanguageSelector, and built <code>&lt;MetricCard&gt;</code>, <code>&lt;FilterPresets&gt;</code>, and <code>downIsGood</code> metric configuration.<br>

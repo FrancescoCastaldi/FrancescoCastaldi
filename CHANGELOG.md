@@ -7,6 +7,11 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-11
+
+### Changed
+- Sincronizzato lo stato live delle Pull Request Open Source all'11 Dicembre 2026: `apache/airflow` passa a `2 in review` con la nuova PR `#78650` (allineamento della gestione `soft_fail` dei sensor deferred al comportamento di `execute()` nel Task SDK).
+
 ## [1.1.1] - 2026-12-08
 
 ### Changed
