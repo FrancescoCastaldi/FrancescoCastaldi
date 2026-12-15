@@ -7,6 +7,12 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-15
+
+### Changed
+- Sincronizzato lo stato live delle Pull Request Open Source al 15 Dicembre 2026: `apache/airflow` passa a `5 in review` con le nuove PR `#78814` (creazione backfill in singola transazione DB), `#78815` (deprecazione opzioni inutilizzate di logging e scheduler) e `#78816` (logging a livello `INFO` per tentativi executor superati).
+- Aggiornato il link di `stratum-navigation-hub` nella Stratum Suite al nome canonico del repository (`superset-plugin-chart-stratum-navigation-hub`).
+
 ## [1.1.3] - 2026-12-11
 
 ### Changed
