@@ -7,6 +7,15 @@ Il formato e basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-19
+
+### Changed
+- Sincronizzato lo stato live delle Pull Request Open Source al 19 Dicembre 2026:
+  - `Canner/WrenAI` passa a `4 merged · 1 in review` con il merge di `#2919` (byte-Range HTTP e `--host` in `wren genbi open`) e `#2920` (analisi MDL sui cube in assenza di view).
+  - `trinodb/trino` passa a `2 merged · 1 in review` con la nuova PR `#32876` (errore su valori fuori range nei getter integrali JDBC).
+  - `apache/superset` passa a `25 merged` (`#45895` chiusa senza merge).
+  - Rimosso `PostHog/posthog.com` (`#22967` chiusa senza merge il 16 Dicembre 2026).
+
 ## [1.1.4] - 2026-12-15
 
 ### Changed
